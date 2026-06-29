@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2g0049/WYG/v1/juan/2
+seq: 2
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2g0049_WYG_002-1a, image: WYG0458/WYG0458-0526a.png}
+body:
+  text: 儒林宗派卷二鄞縣萬斯同撰右左氏春秋儒林宗派卷二
+  hash: sha256:054801e6551db5330e95374d73811959c91b7f7ac16af80a83c81f89d4b891d0
+metadata:
+  title: 儒林宗派
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:36:15.857969'
+  juan_title: 卷二
+  source:
+    repository: kanripo
+    path: KR2g0049/KR2g0049_002.txt
+hash: sha256:5c04ccbf1f94adbaa577abb91de9bd86212985e83c2098b653014549834d571b

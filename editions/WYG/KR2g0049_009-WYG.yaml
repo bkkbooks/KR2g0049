@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2g0049/WYG/v1/juan/9
+seq: 9
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2g0049_WYG_009-1a, image: WYG0458/WYG0458-0550a.png}
+body:
+  text: 儒林宗派卷九鄞縣萬斯同撰宋朱熹仲晦考亭建安文公朱子學派葉任道味道弟潘植立之懐安劉炳韜仲爚弟劉炯李文子公瑾方子弟陳孔夙孔碩兄朱埜文公子文之朱在文公子敬之附録八世孫孫世襲士五經博右朱氏建安派朱楙伯盛穗弟右朱氏建陽派儒林宗派卷九
+  hash: sha256:c1ce3e0bfb6158c1c1224a03e9730342933401e6d9081e159ee426d31edf25dc
+metadata:
+  title: 儒林宗派
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:36:15.857969'
+  juan_title: 卷九
+  source:
+    repository: kanripo
+    path: KR2g0049/KR2g0049_009.txt
+hash: sha256:83078a628a8aecbbbcdcdf3a02a3d518daa99447f42ea30ce54b318215cb5295

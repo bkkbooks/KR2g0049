@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2g0049/WYG/v1/juan/5
+seq: 5
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2g0049_WYG_005-1a, image: WYG0458/WYG0458-0537a.png}
+body:
+  text: 儒林宗派卷五鄞縣萬斯同撰南朝宋齊梁陳臧燾徐廣傅隆周續之闗康之雷次宗何尚之何承天裴松之子駰孫昭明曽孫子野賀道力子損孔黙之顧歡伏曼容伏暅曼容子祖冲之祖暅冲之子子皓王儉陸澄王摛何憲孔逷劉瓛弟璡劉顯瓛子蔡仲熊婁幼瑜明僧紹明山賔僧紹子司馬憲崔慰祖臧榮緒吳苞徐伯珍沈麟士范述曾辛普明闗康之門人諸葛璩同上陸璉沈峻嚴植之賀瑒損子賀革瑒子賀琛瑒從子何佟之司馬褧顧協徐摛司馬筠卞華何𦙍尚之孫崔靈恩虞僧誕孔僉何𦙍門人孔元素僉從子繆昭周捨徐勉范岫傅昭庾於陵許懋許亨懋子蕭子顯殷鈞吳均劉昭劉峻劉霽劉杳劉歊劉之遴阮孝緒盧廣孫詳蔣顯太史叔明沈麟士門人王慧興沈峻沈麟士門人沈文阿峻子劉嵒沈宏沈熊張及孔子雲以上並沈峻門人孔子袪皇侃沈洙宋懷方劉文紹戚衮劉文紹門人張崖同上鄭灼皇侃門人周𢎞正陸詡沈徳威賀徳基全緩張譏顧越賀文發龔孟舒沈不害王元規沈文阿門人陸慶杜之偉岑之敬虞荔弟寄顧野王姚察儒林宗派卷五
+  hash: sha256:e00250122c2b01e48e5eac322d3c50be89accbc8e2966981638a91bea28423bf
+metadata:
+  title: 儒林宗派
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:36:15.857969'
+  juan_title: 卷五
+  source:
+    repository: kanripo
+    path: KR2g0049/KR2g0049_005.txt
+hash: sha256:d9e0ac8bf77cb1a39946d45ca03f1ccc8304be59653f30e345dcce2c326df981
